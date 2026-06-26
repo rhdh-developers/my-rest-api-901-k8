@@ -33,7 +33,7 @@ spec:
       containers:
       - name: my-rest-api-901
         # image is updated by the Tekton pipeline after each build
-        image: image-registry.openshift-image-registry.svc:5000/my-rest-api/my-rest-api-901:latest
+        image: image-registry.openshift-image-registry.svc:5000/my-rest-api/my-rest-api-901@sha256:a55e40c892d88d312af2f8dbdb771a409ec7c76d04c43e6dd0abc637deb2059a
         imagePullPolicy: Always
         ports:
         - containerPort: 8000
